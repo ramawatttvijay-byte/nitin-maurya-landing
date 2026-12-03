@@ -184,6 +184,14 @@ p{margin:0}img{display:block;max-width:100%}button{font:inherit;color:inherit}
 .stat b{display:block;font-size:clamp(34px,4vw,46px);letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
 .stat small{display:block;color:var(--mute);font-size:14px;margin-top:8px;line-height:1.35}
 
+.pillars{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.pillars li{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-radius:18px;background:var(--alt);border:1px solid transparent;transition:transform .5s var(--ease),background .4s,border-color .4s,box-shadow .5s var(--ease)}
+.pillars li:hover{transform:translateX(4px);background:#fff;border-color:rgba(0,113,227,.18);box-shadow:0 18px 40px -26px rgba(0,60,140,.35)}
+.pillars i{flex:none;width:34px;height:34px;border-radius:11px;background:#fff;display:grid;place-items:center;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.pillars b{display:block;font-size:15.5px;letter-spacing:-.015em}
+.pillars small{display:block;color:var(--mute);font-size:13.5px;line-height:1.4;margin-top:2px}
+.quote{margin:24px 0 0;padding:4px 0 4px 18px;border-left:3px solid;border-image:linear-gradient(#0071e3,#6e4cf5,#c2399b) 1;font-size:17px;font-weight:500;letter-spacing:-.015em;line-height:1.45;color:var(--ink)}
+.quote cite{display:block;margin-top:6px;font-style:normal;font-size:13px;font-weight:600;color:var(--mute)}
 /* stories */
 .dark{background:#000;color:#f5f5f7}
 .dark .sub{color:#a1a1a6}.dark .eyebrow{color:#2997ff}
@@ -408,8 +416,11 @@ footer a{color:var(--mute);text-decoration:none}footer a:hover{color:var(--ink)}
   #aboutText .role{order:3;font-size:15px;margin-bottom:22px}
   .halo{order:4;width:68%;max-width:270px;margin:0 auto}
   #aboutText .sub{order:5;margin:26px 0 0;font-size:16px}
-  #aboutText .stats{order:6;margin:22px 0 22px}
-  #aboutText>.btn{order:7;width:100%}
+  #aboutText .pillars{order:6;margin-top:20px}
+  #aboutText .quote{order:7;font-size:15.5px;margin-top:20px}
+  .pillars li{padding:12px 14px}
+  #aboutText .stats{order:8;margin:22px 0 22px}
+  #aboutText>.btn{order:9;width:100%}
   .halo .pic{border-radius:28px}.halo .ring{border-radius:34px}
   .chips{margin:16px -30% 0;gap:8px}
   .chip{padding:8px 12px 8px 8px;border-radius:14px}
@@ -542,7 +553,13 @@ footer a{color:var(--mute);text-decoration:none}footer a:hover{color:var(--ink)}
       <span class="eyebrow rv">Meet your mentor</span>
       <h2 class="rv d1">Hi, I'm Nitin Maurya.</h2>
       <p class="role rv d1">Digital Skills Mentor <span>· Meta Ads, Content &amp; AI</span></p>
-      <p class="sub rv d2">2+ years in performance marketing: running Meta ad campaigns, creating content, building websites and using AI to deliver faster. Today I mentor learners one-on-one, with one skill, real practice and a clear path to their first income.</p>
+      <p class="sub rv d2">For 2+ years I've done this work hands-on: running Meta ad campaigns, creating content and building websites, with AI in every step. Most students learn from tutorials and still don't earn. My mentorship fixes exactly that.</p>
+      <ul class="pillars rv d2">
+        <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/></svg></i><span><b>Real work, not theory</b><small>Learn on live projects, the way clients pay for it.</small></span></li>
+        <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></i><span><b>Personal 1:1 guidance</b><small>Your doubts, your pace, answered by me.</small></span></li>
+        <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></i><span><b>Honest, always</b><small>No fake income promises. Just skill and direction.</small></span></li>
+      </ul>
+      <blockquote class="quote rv d3">“My goal is simple: help you earn your first income from a real skill.”<cite>Nitin Maurya</cite></blockquote>
       <div class="stats rv d3">
         <div class="stat"><b><span class="count" data-to="2">0</span>+</b><small>Years hands-on</small></div>
         <div class="stat"><b><span class="count" data-to="5">0</span></b><small>Core skills taught</small></div>
